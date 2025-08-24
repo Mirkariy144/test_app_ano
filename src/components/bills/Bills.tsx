@@ -8,7 +8,7 @@ export const Bills = () => {
   const [pagesCount] = useState(bills.length / 10);
   const [pageNumber, setPageNumber] = useState(1);
   const paginationHandler = (
-    event: React.ChangeEvent<unknown>,
+    _event: React.ChangeEvent<unknown>,
     page: number
   ) => {
     setPageNumber(page);
